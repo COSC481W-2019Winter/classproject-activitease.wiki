@@ -29,6 +29,6 @@
 - Drew
 - Anthony
 
-### Integration team (ensuring functionality between the front end and back-end:
+### Integration team (ensuring functionality between the front end and back-end):
 - Jon
 - Matt
