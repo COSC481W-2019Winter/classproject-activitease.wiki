@@ -1,4 +1,4 @@
-### Welcome to the classproject-activitease wiki!
+# Welcome to the classproject-activitease wiki!
 
 ## Communication:
 - We have been and will continue to communicate using our group chat in the Slack app.
@@ -19,12 +19,12 @@
 - Second week: have a database that's appropriate for the front-end classes.
 - Third week: have the SQLite link to the front end.
 
-# Front end team:
+### Front end team:
 - Matt
 - Erik
 - Ben
 
-# Back-end team: 
+### Back-end team: 
 - Jon
 - Drew
 - Anthony
