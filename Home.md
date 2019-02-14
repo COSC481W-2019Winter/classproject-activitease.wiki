@@ -1,9 +1,10 @@
-Welcome to the classproject-activitease wiki!
-Communication:
+### Welcome to the classproject-activitease wiki!
+
+## Communication:
 - We have been and will continue to communicate using our group chat in the Slack app.
 - We meet up at least once a week at the library to discuss our assignments and work on our project.
 
-In two weeks, we will have:
+## In two weeks, we will have:
 1. SQLite: be able to save a user that can add interests to a SQLite database file.
 2. Use a simple Java timer temporarily until we implement timer API.
 3. Have all critical and relevant user pages, including:
@@ -13,17 +14,17 @@ In two weeks, we will have:
 4. Have side pages, accessible by a side-menu.
 5. Be able to return to the homepage from all accessible pages.
 
-Time management:
+## Time management:
 - First week: have all classes and pages for the front-end
 - Second week: have a database that's appropriate for the front-end classes.
 - Third week: have the SQLite link to the front end.
 
-Front end team:
+# Front end team:
 - Matt
 - Erik
 - Ben
 
-Back-end team: 
+# Back-end team: 
 - Jon
 - Drew
 - Anthony
