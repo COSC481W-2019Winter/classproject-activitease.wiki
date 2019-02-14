@@ -19,7 +19,7 @@
 - Second week: have a database that's appropriate for the front-end classes.
 - Third week: have the SQLite link to the front end.
 
-### Front end team:
+### Front-end team:
 - Matt
 - Erik
 - Ben
@@ -28,3 +28,7 @@
 - Jon
 - Drew
 - Anthony
+
+### Integration team (ensuring functionality between the front end and back-end:
+- Jon
+- Matt
