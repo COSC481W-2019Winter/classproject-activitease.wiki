@@ -1,6 +1,8 @@
 Welcome to the classproject-activitease wiki!
-
-In two weeks, we will hav:
+Communication:
+*We have been and will continue to communicate using our group chat in the Slack app.
+*We also meet up weekly at the library to discussee our assignments and work on our project. 
+In two weeks, we will have:
 1. SQLite: be able to save a user that can add interests to a SQLite database file.
 2. Use a simple Java timer temporarily until we implement timer API.
 3. Have all critical and relevant user pages, including:
