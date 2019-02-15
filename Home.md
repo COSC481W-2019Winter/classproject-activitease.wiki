@@ -20,9 +20,9 @@
 - Third week: have the SQLite link to the front end.
 
 ### Front-end team:
-- Matt
-- Erik
-- Ben
+- Matt - Interest/add interest page; start and stop timer, savable times
+- Erik - Fill in the FAQ page, home button functionality for FAQ and settings page; move settings to sidebar.
+- Ben - User class/page: Swipe-able and accessible interests for the user, user can click on individual interests to go to that specific page.
 
 ### Back-end team: 
 - Jon
