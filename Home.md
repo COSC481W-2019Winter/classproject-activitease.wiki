@@ -25,9 +25,9 @@
 - Ben - User class/page: Swipe-able and accessible interests for the user, user can click on individual interests to go to that specific page.
 
 ### Back-end team: 
-- Jon
-- Drew
-- Anthony
+- Jon - Modifying Data -> Edit Interest
+- Drew - Posting, deleting data
+- Anthony - Creating Table, storing
 
 ### Integration team (ensuring functionality between the front end and back-end):
 - Jon
