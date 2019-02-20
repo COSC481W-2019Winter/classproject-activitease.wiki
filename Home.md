@@ -20,14 +20,14 @@
 - Third week: have the SQLite link to the front end.
 
 ### Front-end team:
-- Matt - Interest/add interest page; start and stop timer, savable times
+- Matt - Form for add interest page, and having a start and stop timer for the interest page. Help Ben with his Add Interest test, and ensure that it works.
 - Erik - Fill in the FAQ page, home button functionality for FAQ and settings page; move settings to sidebar.
-- Ben - User class/page: Swipe-able and accessible interests for the user, user can click on individual interests to go to that specific page.
+- Ben - User class/page: Swipe-able and accessible interests for the user, user can click on individual interests to go to that specific page. Create an instance of the User with preset interests, and then add an interest from the AddInterest front end page.
 
 ### Back-end team: 
-- Jon - Modifying Data -> Edit Interest
-- Drew - Posting, deleting data
-- Anthony - Creating Table, storing
+- Jon - Knowing the functions for Modifying Data and Edit Interest for SQLite, create the Interest class to be used as an object of the User class.
+- Drew - Posting, deleting data from SQLite. Connections between the interest and User class.
+- Anthony - Creating the SQLite database, and storing the SQLite file. Write the User class from the Architecture specification and test the storability. Help Ben with his Add Interest test, and ensure that it works.
 
 ### Integration team (ensuring functionality between the front end and back-end):
 - Jon
