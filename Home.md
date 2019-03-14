@@ -14,6 +14,14 @@
 4. Have side pages, accessible by a side-menu.
 5. Be able to return to the homepage from all accessible pages.
 
+## Third week of development:
+- Implementing the methods to populate the interest page with backend data.
+- Testing back end integration on both emulators and Android phones.
+- Add in interest streak variable in the database.
+- Having a functional static timer that ticks away at a specified time.
+- The static timer alerts the user that the interest exercise is over.
+- Static daily notifications alert the user from set amount of notifications from the app. 
+
 ## Time management:
 - First week: have all classes and pages for the front-end
 - Second week: have a database that's appropriate for the front-end classes.
