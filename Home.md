@@ -21,7 +21,9 @@
 - Deleting an interest using RoomDB
 - Editing an interest using RoomDB
 - Retrieving and populating an interest page using RoomDB
-- Having a functional timer that ticks away at a time from the database
+- Having an analog timer on interest page
+- Geometry of timer
+- Animation of timer 
 - Preset amount of notifications go off in a sensible timeframe, and the number of which are set from the user.
 - Mathematic equation to calculate how to split up the notifications within a sensible distance from each other.
 
