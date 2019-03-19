@@ -15,12 +15,15 @@
 5. Be able to return to the homepage from all accessible pages.
 
 ## Third week of development:
-- Implementing the methods to populate the interest page with backend data.
-- Testing back end integration on both emulators and Android phones.
-- Add in interest streak variable in the database.
-- Having a functional static timer that ticks away at a specified time.
-- The static timer alerts the user that the interest exercise is over.
-- Static daily notifications alert the user from set amount of notifications from the app. 
+- Build architecture for Room DB and make it functional with MainActivity
+- Revise InterestFragment, HomeFragment, and AddInterestFragment classes for accessing Room DB
+- Adding an interest using RoomDB
+- Deleting an interest using RoomDB
+- Editing an interest using RoomDB
+- Retrieving and populating an interest page using RoomDB
+- Having a functional timer that ticks away at a time from the database
+- Preset amount of notifications go off in a sensible timeframe, and the number of which are set from the user.
+- Mathematic equation to calculate how to split up the notifications within a sensible distance from each other.
 
 ## Time management:
 - First week: have all classes and pages for the front-end
