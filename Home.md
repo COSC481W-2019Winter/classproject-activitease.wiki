@@ -22,8 +22,7 @@
 - Editing an interest using RoomDB
 - Retrieving and populating an interest page using RoomDB
 - Having an analog timer on interest page
-- Geometry of timer
-- Animation of timer 
+- Geometry of timer, using openGL 
 - Preset amount of notifications go off in a sensible timeframe, and the number of which are set from the user.
 - Mathematic equation to calculate how to split up the notifications within a sensible distance from each other.
 
