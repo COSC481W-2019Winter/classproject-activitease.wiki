@@ -1,7 +1,7 @@
 ## Sprint for 3/21:
-- Having the ability to view Room database files
-- Refactor and comment new Room database code
-- Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form
+- Having the ability to view Room database files (A)
+- Refactor and comment new Room database code (M)
+- Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form (D)
 - Highlight activity when selected on home page (B)
 - Write a method to trigger a static notification (B E) 
 
@@ -24,3 +24,4 @@
 - Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
 - On the Add Interest page, selecting the period span spinner should trigger the keyboard to collapse.
 - The Add Interest page sends the user to the home page after submitting a new interest.
+- Go through the User class, and see if there are any implementable or valuable methods inside that can fit with the RoomDB architecture. 
