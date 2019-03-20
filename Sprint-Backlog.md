@@ -2,7 +2,6 @@
 - Having the ability to view Room database files
 - Refactor and comment new Room database code
 - Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form
-- 
 - Highlight activity when selected on home page (B)
 - Write a method to trigger a static notification (B E) 
 
