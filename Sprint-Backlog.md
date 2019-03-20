@@ -1,5 +1,5 @@
 ## Sprint for 3/21:
-### _To mark a task done on the current sprint, bold your name next to your allotted task._
+ _To mark a task done on the current sprint, bold your name next to your allotted task._
 - Having the ability to view Room database files **(A)**
 - Refactor and comment new Room database code **(M)**
 - Populate the home page with all added user information (M)
