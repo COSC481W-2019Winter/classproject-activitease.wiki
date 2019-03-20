@@ -18,7 +18,6 @@
 - Build architecture for Room DB and make it functional with MainActivity (M)
 - AddInterestFragment class for accessing Room DB (D)
 - Adding an interest using RoomDB (A)
-- Highlight activity when selected on home page (B)
 - Geometry of timer, using openGL (J)
 - Write a method to trigger a static notification (B E) 
 
