@@ -6,7 +6,9 @@
 - Write a method to trigger a static notification (B E) 
 
 ## Tasks finished:
-
+- Build architecture for Room DB and make it functional with MainActivity **(M)**
+- AddInterestFragment class for accessing Room DB **(M)**
+- Adding an interest using RoomDB **(M)**
 
 ## Sprint tasks for later:
 - Deleting an interest using RoomDB (D)
