@@ -14,24 +14,6 @@
 4. Have side pages, accessible by a side-menu.
 5. Be able to return to the homepage from all accessible pages.
 
-## Sprint for 3/21:
-- Visualize the database
-- 
-- Highlight activity when selected on home page (B)
-- Geometry of timer, using openGL (J)
-- Write a method to trigger a static notification (B E) 
-
-## Sprint tasks for later:
-- Deleting an interest using RoomDB (D)
-- Revise InterestFragment ()
-- Editing an interest using RoomDB (A)
-- Test for delete interest (A)
-- Test for edit interest (D)
-- Retrieving and populating an interest page using RoomDB (M) 
-- Have ActivitEase trigger phone push notifications (B E)
-- Preset amount of notifications go off the number of which which are set from the user. (B E)
-- Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
-
 ## Time management:
 - First week: have all classes and pages for the front-end
 - Second week: have a database that's appropriate for the front-end classes.
