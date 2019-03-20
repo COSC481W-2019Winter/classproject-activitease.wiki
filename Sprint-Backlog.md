@@ -1,14 +1,17 @@
 ## Sprint for 3/21:
-- Visualize the database
+- Having the ability to view Room database files
+- Refactor and comment new Room database code
+- Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form
 - 
 - Highlight activity when selected on home page (B)
-- Geometry of timer, using openGL (J)
 - Write a method to trigger a static notification (B E) 
 
 ## Tasks finished:
 - Build architecture for Room DB and make it functional with MainActivity **(M)**
 - AddInterestFragment class for accessing Room DB **(M)**
 - Adding an interest using RoomDB **(M)**
+- Geometry of timer, using openGL **(J)**
+- Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
 
 ## Sprint tasks for later:
 - Deleting an interest using RoomDB (D)
@@ -20,3 +23,5 @@
 - Have ActivitEase trigger phone push notifications (B E)
 - Preset amount of notifications go off the number of which which are set from the user. (B E)
 - Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
+- On the Add Interest page, selecting the period span spinner should trigger the keyboard to collapse.
+- The Add Interest page sends the user to the home page after submitting a new interest.
