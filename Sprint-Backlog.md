@@ -1,6 +1,7 @@
 ## Sprint for 3/21:
  _To mark a task done on the current sprint, bold your name next to your allotted task._
 - Having the ability to view Room database files **(A)**
+- Researched how to do subtables with Room, in order to have custom set notification times **(A)**
 - Refactor and comment new Room database code **(M)**
 - Populate the home page with all added user information (M)
 - Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form (D)
