@@ -1,3 +1,5 @@
+ _To mark a task done on the current sprint, bold your name next to your allotted task._
+
 ## Sprint for 3/28:
 - Timer fully functional (J)
 - Timer has ticking animation (J)
@@ -27,8 +29,7 @@
 - Adding an interest using RoomDB **(M)**
 - Adjust the add interest xml so that the number of notifications are easily entered. **(M)**
 - Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
-- Geometry of timer, using openGL (J)
- _To mark a task done on the current sprint, bold your name next to your allotted task._
+- Geometry of timer, using openGL **(J)**
 - Having the ability to view Room database files **(A)**
 - Researched how to do subtables with Room, in order to have custom set notification times **(A)**
 - Geometry of timer, using openGL **(J)**
