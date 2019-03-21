@@ -30,6 +30,7 @@
 - On the Add Interest page, selecting the period span spinner should trigger the keyboard to collapse.
 - The Add Interest page sends the user to the home page after submitting a new interest.
 - Ensure that a new interest cannot have the same name as a previous one.
+- Find alternative to button for interest page directory, that can show multiple data values.
 
 ## Tasks finished:
 - Go through the User class, and see if there are any implementable or valuable methods inside that can fit with the RoomDB architecture. **(A)**
