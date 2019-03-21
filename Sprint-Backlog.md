@@ -13,6 +13,7 @@
 - Build architecture for Room DB and make it functional with MainActivity **(M)**
 - AddInterestFragment class for accessing Room DB **(M)**
 - Adding an interest using RoomDB **(M)**
+- Adjust the add interest xml so that the number of notifications are easily entered.
 - Geometry of timer, using openGL **(J)**
 - Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
 
