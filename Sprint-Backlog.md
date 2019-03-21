@@ -24,6 +24,7 @@
 - Test for delete interest (A)
 - Test for edit interest (D)
 - Retrieving and populating an interest page using RoomDB (M) 
+- Adding a new interest creates a button on the home page for that interest. This button sends the user to that interest's interest page.
 - Have ActivitEase trigger phone push notifications (B E)
 - Preset amount of notifications go off the number of which which are set from the user. (B E)
 - Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
