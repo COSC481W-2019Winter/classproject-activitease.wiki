@@ -3,7 +3,7 @@
 - Having the ability to view Room database files **(A)**
 - Researched how to do subtables with Room, in order to have custom set notification times **(A)**
 - Refactor and comment new Room database code **(M)**
-- Populate the home page with all added user information (M)
+- Populate the home page with all added user information **(M)**
 - Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form (D)
 - Test and debug the Add Interest catch block as needed (M)
 - Highlight activity when selected on home page (B)
