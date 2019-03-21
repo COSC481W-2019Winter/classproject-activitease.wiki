@@ -2,6 +2,7 @@
  _To mark a task done on the current sprint, bold your name next to your allotted task._
 - Having the ability to view Room database files **(A)**
 - Researched how to do subtables with Room, in order to have custom set notification times **(A)**
+- Geometry of timer, using openGL **(J)**
 - Refactor and comment new Room database code **(M)**
 - Populate the home page with all added user information **(M)**
 - Create a try catch block to prevent crashes on the Add Interest form, from users not filling out the entire form **(D)**
@@ -14,7 +15,6 @@
 - AddInterestFragment class for accessing Room DB **(M)**
 - Adding an interest using RoomDB **(M)**
 - Adjust the add interest xml so that the number of notifications are easily entered.
-- Geometry of timer, using openGL **(J)**
 - Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
 
 ## Sprint tasks for later:
