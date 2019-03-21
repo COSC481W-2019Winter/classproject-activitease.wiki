@@ -38,3 +38,4 @@
 - Adding an interest using RoomDB **(M)**
 - Adjust the add interest xml so that the number of notifications are easily entered. **(M)**
 - Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
+- Geometry of timer, using openGL (J)
