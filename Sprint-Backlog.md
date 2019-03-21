@@ -10,25 +10,31 @@
 - Highlight activity when selected on home page (B)
 - Write a method to trigger a static notification (B E) 
 
+## Sprint for 3/28:
+- Timer fully functional (J)
+- Timer has ticking animation (J)
+- Retrieving and populating an interest page using RoomDB (J) 
+- Adding a new interest creates a button on the home page for that interest. (M)
+- An interest's button on the home page sends the user to that interest's interest page. (M)
+- Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
+- Have ActivitEase interests trigger phone push notifications (B E)
+- Preset amount of notifications go off the number of which which are set from the user. (B E)
+- Deleting an interest using RoomDB (D)
+- Test for edit interest (D)
+- Editing an interest using RoomDB (A)
+- Test for delete interest (A)
+
+
+## Sprint tasks for later:
+- Revise InterestFragment ()
+- On the Add Interest page, selecting the period span spinner should trigger the keyboard to collapse.
+- The Add Interest page sends the user to the home page after submitting a new interest.
+- Ensure that a new interest cannot have the same name as a previous one.
+
 ## Tasks finished:
+- Go through the User class, and see if there are any implementable or valuable methods inside that can fit with the RoomDB architecture. **(A)**
 - Build architecture for Room DB and make it functional with MainActivity **(M)**
 - AddInterestFragment class for accessing Room DB **(M)**
 - Adding an interest using RoomDB **(M)**
 - Adjust the add interest xml so that the number of notifications are easily entered. **(M)**
 - Edited ReadMe to account for openGL library and Room Persistence Library dependencies **(J M)**
-
-## Sprint tasks for later:
-- Deleting an interest using RoomDB (D)
-- Revise InterestFragment ()
-- Editing an interest using RoomDB (A)
-- Test for delete interest (A)
-- Test for edit interest (D)
-- Retrieving and populating an interest page using RoomDB (M) 
-- Adding a new interest creates a button on the home page for that interest. This button sends the user to that interest's interest page.
-- Have ActivitEase trigger phone push notifications (B E)
-- Preset amount of notifications go off the number of which which are set from the user. (B E)
-- Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
-- On the Add Interest page, selecting the period span spinner should trigger the keyboard to collapse.
-- The Add Interest page sends the user to the home page after submitting a new interest.
-- Go through the User class, and see if there are any implementable or valuable methods inside that can fit with the RoomDB architecture. 
-- Ensure that a new interest cannot have the same name as a previous one.
