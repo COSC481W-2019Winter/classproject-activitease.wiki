@@ -8,7 +8,7 @@
 - An interest's button on the home page sends the user to that interest's interest page. (M)
 - Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
 - Have ActivitEase interests trigger phone push notifications (B E)
-- Preset amount of notifications go off the number of which which are set from the user. (B E)
+- Preset amount of notifications go off. The number of which are set from the user. (B E)
 - Deleting an interest using RoomDB (D)
 - Test for edit interest (D)
 - Editing an interest using RoomDB (A)
