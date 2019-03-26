@@ -11,7 +11,7 @@
 - Preset amount of notifications go off, the number of which are set from the user. (B E)
 - Deleting an interest using RoomDB (D)
 - Test for edit interest (D)
-- Editing an interest using RoomDB (A)
+- Editing an interest using RoomDB **(A)**
 - Test for delete interest (A)
 
 
