@@ -40,4 +40,4 @@
 - Highlight activity when selected on home page **(B)**
 - Write a method to trigger a static notification **(B E)** 
 - Add a timerRunning boolean variable to the database **(M)**
-- Added notification times to the interest table, and implemented getter and setter methods to update all interest times at once, rather than manually getting and setting each individual notification time.
+- Added notification times to the interest table, and implemented getter and setter methods to update all interest times at once, rather than manually getting and setting each individual notification time. **(M)**
