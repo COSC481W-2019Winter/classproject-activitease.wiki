@@ -3,3 +3,4 @@
 - If you add an interest with 0 notifications, the app will crash (MC, 3/27/19)
 - If a user updates an interest to 0 notifications, the app will crash (AB, 3/27/19)
 - If you add an interest with a number in the name, the app will crash (MC, 3/27/19)
+- Opening the interest page crashes the app immediately (MC, 3/27/19 @ 6:54PM)
