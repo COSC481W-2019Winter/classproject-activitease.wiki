@@ -6,7 +6,7 @@
 - Retrieving and populating an interest page using RoomDB (J) 
 - Adding a new interest creates a button on the home page for that interest. (M)
 - An interest's button on the home page sends the user to that interest's interest page. (M)
-- Integrate equation to calculate how to split up the notifications within a sensible distance from each other. (M)
+- Integrate equation to calculate how to split up the notifications within a sensible distance from each other. **(M)**
 - Have ActivitEase interests trigger phone push notifications (B E)
 - Preset amount of notifications go off, the number of which are set from the user. (B E)
 - Deleting an interest using RoomDB (D)
@@ -39,3 +39,5 @@
 - Test and debug the Add Interest catch block as needed **(M)**
 - Highlight activity when selected on home page **(B)**
 - Write a method to trigger a static notification **(B E)** 
+- Add a timerRunning boolean variable to the database **(M)**
+- Added notification times to the interest table, and implemented getter and setter methods to update all interest times at once, rather than manually getting and setting each individual notification time.
