@@ -1,3 +1,4 @@
 ### Write a short description of the bug, along with your initials, and the day that you first noticed the bug.
 
 - If you add an interest with 0 notifications, the app will crash (MC, 3/27/19)
+-- If a user updates an interest to 0 notifications, the app will crash (AB, 3/27/19)
