@@ -7,7 +7,7 @@
 - Have ActivitEase interests trigger phone push notifications (B E)
 - Preset amount of notifications go off, the number of which are set from the user. (B E)
 
-## Spring for 4/5 
+## Sprint for 4/5 
 
 - Timer Refactoring (Jon)
 - Everyone comment code 
