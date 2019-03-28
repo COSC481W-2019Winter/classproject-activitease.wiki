@@ -7,6 +7,24 @@
 - Have ActivitEase interests trigger phone push notifications (B E)
 - Preset amount of notifications go off, the number of which are set from the user. (B E)
 
+## Spring for 4/5 
+
+- Timer Refactoring (Jon)
+- Everyone comment code 
+- Optimize Timer code (Jon)
+- Get data linked to timer (Jon) 
+- Refactor Edit Interest (Anthony)
+- Update notifications to current version of android (Ben, Erik) 
+- UI for activity adjusted (Matt)
+- Refactor Add_Interest (Matt)
+- Add Interest page takes you back to home page (Matt)
+- Container on home page for interests, populated with database info (Matt)
+- FAQ Page requirements (Erik) (Ben)
+- About this App requirements (Erik) (Ben)
+- Settings page takes you somewhere (Ben)
+- Removing Interest page from navigation drawer (Matt)
+
+
 
 ## Sprint tasks for later:
 - Revise InterestFragment ()
