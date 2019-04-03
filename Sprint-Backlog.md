@@ -13,6 +13,7 @@
 - Everyone comment code 
 - Optimize Timer code (Jon)
 - Get data linked to timer (Jon) 
+- Make timer display correct time (Drew)
 - Refactor Edit Interest (Anthony)
 - Update notifications to current version of android (Ben, Erik) 
 - UI for activity adjusted (Matt)
