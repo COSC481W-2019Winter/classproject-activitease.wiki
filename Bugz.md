@@ -6,3 +6,4 @@
 - Opening the interest page crashes the app immediately (MC, 3/27/19 @ 6:54PM)
 - If the user enters more than 10 interests, the app will never function again. (AB, 4/3/19 @10:14PM)
   - If that occurs, go into the Device Explorer, find and delete the databases folder. Running the app after should work.
+- Interest Page only shows up to 15 characters (MC, 4/8/19, probs about 5:18PM)
