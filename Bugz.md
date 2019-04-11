@@ -5,4 +5,4 @@
 - If you add an interest with a number in the name, the app will crash (MC, 3/27/19) Resolved
 - Interest Page only shows up to 15 characters (MC, 4/8/19, probs about 5:18PM)
 - getInterestCt(); DAO Query currently gives the count of all ever created interests, even if they have been deleted (MC, 4/10/19)
-- If you add an Interest with a space in the name, the app will crash (DS, 4/10/19)
+- If you add an Interest with a space in the name, the app will crash (DS, 4/10/19) Resolved
